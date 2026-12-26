@@ -6,7 +6,7 @@ Python IDE for Windows with smart completion, debugger, Jupyter, Django and remo
 
 PyCharm 2026.3.2 is the Windows build of JetBrains' unified Python IDE. The old Community Edition is folded in: the open-source core stays free, Jupyter now ships inside that core, and every fresh install opens with a 30-day Pro trial. The 2026.3 update brought the redesigned New UI, faster indexing and better AI assistance.
 
-This is an independent package assembled by maintainers, not a JetBrains release. The button above leads to our own download page. The notes below cover hardware, what the free and Pro tiers include, and the path from installer to a first project with a virtual environment.
+This is an independent package assembled by maintainers, not a JetBrains release. The button above leads to our own download page. Hardware numbers come from JetBrains' requirements page.
 
 ## Screenshots
 
@@ -20,7 +20,7 @@ This is an independent package assembled by maintainers, not a JetBrains release
 
 The editor reads Python well: completion follows inferred types, inspections fire as you type, and quick fixes cover a long list of common patterns. Refactoring handles rename, extract method, change signature, move and inline, and works across Python, JavaScript, SQL and templates.
 
-Debugging happens in the gutter. Breakpoints, inline variable values, watches, conditional breakpoints, evaluate expression. No extra setup.
+Debugging happens in the gutter: breakpoints, inline variable values, watches, conditional breakpoints, evaluate expression. Nothing to configure first.
 
 Jupyter support is free now. The notebook editor runs cells, renders rich output, exposes a variable explorer and connects to remote kernels without a subscription.
 
