@@ -1,16 +1,14 @@
-# JetBrains PyCharm 2026 : Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development
+# JetBrains PyCharm 2026
 
-[![Download](screenshots/btn_download.png)](#)
+Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development
 
-## 00 · 📦 Intro
+[![Install on Windows](screenshots/btn_download.png)](#)
 
-JetBrains PyCharm 2026 is a unified Python IDE for Windows that folds the former Community Edition into one product: the open-source core stays free, Jupyter support now ships in the core, and every install starts with a 30-day Pro trial. Version 2026.3 brings the redesigned New UI, faster indexing and improved AI assistance.
+PyCharm 2026.3.2 is the Windows build of JetBrains' unified Python IDE. The old Community Edition is folded in: the open-source core stays free, Jupyter now ships inside that core, and every fresh install opens with a 30-day Pro trial. The 2026.3 update brought the redesigned New UI, faster indexing and better AI assistance.
 
-This page covers the Windows build of PyCharm 2026.3: official hardware requirements, what each edition unlocks, how to get from the installer to a running project with a virtual environment, plus screenshots of the real workspace. It is an independent information repository; the download button opens our own download page.
+This is an independent package assembled by maintainers, not a JetBrains release. The button above leads to our own download page. The notes below cover hardware, what the free and Pro tiers include, and the path from installer to a first project with a virtual environment.
 
-## 01 · ⬇️ Download
-
-[![Download JetBrains PyCharm 2026 for Windows](screenshots/btn_download.png)](#)
+## Screenshots
 
 ![JetBrains PyCharm 2026.3 workspace with project tree and About dialog](screenshots/pycharm_2026.jpg)
 
@@ -18,85 +16,71 @@ This page covers the Windows build of PyCharm 2026.3: official hardware requirem
 
 ![PyCharm project window with main.py and Python 3.9 interpreter](screenshots/pycharm_2021.png)
 
-## 02 · ✨ Features
+## What's inside
 
-- **Smart Python editor:** Context-aware completion, type inference, instant inspections and quick fixes for thousands of code patterns.
+The editor reads Python well: completion follows inferred types, inspections fire as you type, and quick fixes cover a long list of common patterns. Refactoring handles rename, extract method, change signature, move and inline, and works across Python, JavaScript, SQL and templates.
 
-- **Safe refactoring:** Rename, extract method, change signature, move and inline operations across Python, JavaScript, SQL and templates.
+Debugging happens in the gutter. Breakpoints, inline variable values, watches, conditional breakpoints, evaluate expression. No extra setup.
 
-- **Visual debugger:** Breakpoints, inline variable values, watches, conditional breakpoints and evaluate-expression in the gutter.
+Jupyter support is free now. The notebook editor runs cells, renders rich output, exposes a variable explorer and connects to remote kernels without a subscription.
 
-- **Jupyter in the core:** Notebook editor with cell execution, rich output, variable explorer and remote kernel support free of charge.
+Project templates cover Django, Flask, FastAPI, SQLAlchemy, pandas, Polars, PyTorch, TensorFlow and scikit-learn. Interpreter management lists venv, virtualenv, uv, conda, pip and Poetry, with a switcher in the status bar. Version control covers Git, GitHub, GitLab and Mercurial. Remote work goes over WSL 2, SSH and Docker interpreters.
 
-- **Web and data frameworks:** Django, Flask, FastAPI, SQLAlchemy, pandas, Polars, PyTorch, TensorFlow and scikit-learn project templates.
+The Pro tier adds Django, Flask and FastAPI Pro tooling, a database browser, the profiler, an HTTP client and the remote development backend.
 
-- **Environments and packaging:** venv, virtualenv, uv, conda, pip and Poetry, with an interpreter switcher in the status bar.
+## How it works
 
-- **VCS and remote work:** Git, GitHub, GitLab and Mercurial integration; WSL 2, SSH and Docker remote interpreters.
+1. Use the button above, then grab the Windows 64-bit installer from the landing page.
+2. Run the wizard, pick an install directory, keep the .py association and desktop shortcut if you want them.
+3. Accept the privacy notice on first launch. The 30-day Pro trial starts on its own and simply expires into the free tier.
+4. Create a project, point the interpreter at a virtualenv or conda environment, and wait for indexing to finish.
+5. Open or write a .py file, hit the green gutter button to run main.py, and set breakpoints from the Run panel when something goes wrong.
 
-- **Pro extras:** Django/Flask/FastAPI Pro tools, database browser, profiler, HTTP client and remote development backend.
-
-## 03 · ⚙️ How it works
-
-1. Use the download button above and grab the Windows 64-bit installer from the landing page.
-2. Run the setup wizard, choose a install directory and keep the .py file association and desktop shortcut enabled.
-3. On first launch accept the privacy notice; PyCharm starts with a 30-day Pro trial that can be left to expire into the free tier.
-4. Create a new project, point the interpreter at a virtualenv or conda environment and wait for indexing to finish.
-5. Write or open Python files, run main.py with the green gutter button and debug with breakpoints from the Run panel.
-
-## 04 · 🧩 Compatibility
-
-- Windows 10 and Windows 11, x86_64 and arm64 builds
-- Python 2.7 and Python 3.9 through 3.15, plus bundled JetBrains Runtime 21 (no external Java install needed)
-- WSL 2 distributions, Docker containers and SSH remote interpreters
-- Plugin marketplace for Vue, React, Terraform, Ansible, AWS Toolkit and more
-- Synchronized with JetBrains account settings and Toolbox App installs
-
-## 05 · 🔧 Requirements
+## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
 | Operating System | Windows 10 or Windows 11 (64-bit) | Windows 11 x64 |
-| CPU | x86_64 or arm64 processor with 4 cores | Modern 6+ core CPU |
-| Memory (RAM) | 8 GB total RAM; 3 GB available for IDE processes | 16 GB |
+| CPU | x86_64 or arm64 with 4 cores | Modern 6+ core CPU |
+| Memory (RAM) | 8 GB total, 3 GB available to IDE processes | 16 GB |
 | Disk Space | 10 GB free | SSD |
 | Display | 1280x720 | 1920x1080 or higher |
 | Python Toolchain | Python 2.7, or Python 3.9 to 3.15 | Python 3.12–3.14 |
 
-## 06 · ❓ FAQ
+## Compatibility
 
-**Is PyCharm 2026 free now?**
+- Windows 10 and Windows 11, x86_64 and arm64 builds
+- Python 2.7 and Python 3.9 through 3.15, with JetBrains Runtime 21 bundled so no external Java install is needed
+- WSL 2 distributions, Docker containers and SSH remote interpreters
+- Plugin marketplace for Vue, React, Terraform, Ansible, AWS Toolkit and others
+- Settings sync through a JetBrains account, plus installs managed by the Toolbox App
 
-The core IDE remains free and open-source and now includes Jupyter. Pro features unlock automatically during the 30-day trial and stay available with a subscription.
+## FAQ
 
-**Do I need to install Java first?**
+### Is PyCharm 2026 free now?
 
-No. PyCharm bundles its own JetBrains Runtime (JBR 21), and the installer does not require a system JDK.
+The core IDE is still free and open-source, and Jupyter is part of it now. Pro features unlock during the 30-day trial and stay on with a subscription.
 
-**Which Python versions are supported?**
+### Do I need to install Java first?
 
-Python 2.7 and Python 3.9 to 3.15 are supported in version 2026.3; older 3.x releases can still be used as remote interpreters but are outside the official list.
+No. PyCharm ships its own JetBrains Runtime (JBR 21), so the installer does not ask for a system JDK.
 
-**Can I develop inside WSL 2?**
+### Which Python versions are supported?
 
-Yes. PyCharm supports WSL 2 interpreters, Docker containers and SSH targets for remote development, with the same code and run configurations.
+Python 2.7 and Python 3.9 to 3.15 in version 2026.3. Older 3.x releases still work as remote interpreters but are outside the official list.
 
-**How much disk space should I reserve?**
+### Can I develop inside WSL 2?
 
-JetBrains lists 10 GB; with several virtual environments, caches and plugins an SSD free space of 20 GB or more is comfortable.
+Yes. WSL 2 interpreters, Docker containers and SSH targets all work as remote development targets with the same code and run configurations.
 
-## 07 · 📜 Disclaimer
+### How much disk space should I reserve?
 
-Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
+JetBrains lists 10 GB. With a few virtual environments, caches and plugins, 20 GB or more of SSD space is comfortable.
 
-Trademarks. All product names, logos, and brands referenced in this repository are the property of their respective owners. Use of these names does not imply any endorsement.
+## Notes
 
-No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
+This repository holds an independent build assembled by maintainers. It does not come from JetBrains and implies no endorsement. Product names and logos belong to their owners. The package is provided as is, without warranty of any kind.
 
-## 08 · 📄 License
+## License
 
-The repository contents (README, scripts, button graphics, build artifacts) are released under CC BY-SA 4.0. You may redistribute and adapt the contents, including for commercial purposes, with attribution. The license applies only to the contents of this repository, not to any upstream vendor software referenced by it.
-
-## 09 · 🏷 Topics
-
-pycharm, pycharm-2026, jetbrains, python-ide, python-development, ide, code-editor, debugger, jupyter-notebook, django, flask, python-debugging, windows-software, developer-tools, programming
+Released under the BSD-3-Clause License. Copyright (c) 2026 Petr Svoboda.
