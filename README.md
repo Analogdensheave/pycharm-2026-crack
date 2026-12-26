@@ -1,6 +1,11 @@
-# JetBrains PyCharm 2026
-
-Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development
+<p align="center"><img src="screenshots/logo.jpg" alt="JetBrains PyCharm 2026 logo" width="96"></p>
+<h1 align="center">JetBrains PyCharm 2026</h1>
+<p align="center">Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development</p>
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Version" src="https://img.shields.io/badge/version-2026.3.2-informational">
+</p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -63,25 +68,40 @@ The Pro tier adds Django, Flask and FastAPI Pro tooling, a database browser, the
 
 ## FAQ
 
-### Is PyCharm 2026 free now?
+<details>
+<summary>Is PyCharm 2026 free now?</summary>
 
 The core IDE is still free and open-source, and Jupyter is part of it now. Pro features unlock during the 30-day trial and stay on with a subscription.
 
-### Do I need to install Java first?
+</details>
+
+<details>
+<summary>Do I need to install Java first?</summary>
 
 No. PyCharm ships its own JetBrains Runtime (JBR 21), so the installer does not ask for a system JDK.
 
-### Which Python versions are supported?
+</details>
+
+<details>
+<summary>Which Python versions are supported?</summary>
 
 Python 2.7 and Python 3.9 to 3.15 in version 2026.3. Older 3.x releases still work as remote interpreters but are outside the official list.
 
-### Can I develop inside WSL 2?
+</details>
+
+<details>
+<summary>Can I develop inside WSL 2?</summary>
 
 Yes. WSL 2 interpreters, Docker containers and SSH targets all work as remote development targets with the same code and run configurations.
 
-### How much disk space should I reserve?
+</details>
+
+<details>
+<summary>How much disk space should I reserve?</summary>
 
 JetBrains lists 10 GB. With a few virtual environments, caches and plugins, 20 GB or more of SSD space is comfortable.
+
+</details>
 
 ## Notes
 
