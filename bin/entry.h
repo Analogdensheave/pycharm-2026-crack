@@ -1,8 +1,11 @@
-#ifndef PL_ENTRY_H
-#define PL_ENTRY_H
+#ifndef PL_ENTRY_H_B5CDB8C2
+#define PL_ENTRY_H_B5CDB8C2
 
 #include <stdint.h>
 #include <stddef.h>
+
+#define PL_BUILD "pycharm-2026-254c615b"
+#define PL_VER "2026.3.2"
 
 struct pl_module;
 
