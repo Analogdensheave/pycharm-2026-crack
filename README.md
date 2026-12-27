@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.jpg" alt="JetBrains PyCharm 2026 logo" width="96"></p>
 <h1 align="center">JetBrains PyCharm 2026</h1>
 <p align="center">Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development</p>
+<p align="center"><b>JetBrains PyCharm 2026 2026.3.2 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -102,6 +103,14 @@ Yes. WSL 2 interpreters, Docker containers and SSH targets all work as remote de
 JetBrains lists 10 GB. With a few virtual environments, caches and plugins, 20 GB or more of SSD space is comfortable.
 
 </details>
+
+<details>
+<summary>Where can I download JetBrains PyCharm 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the JetBrains PyCharm 2026 2026.3.2 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: pycharm 2026 free download, pycharm 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
