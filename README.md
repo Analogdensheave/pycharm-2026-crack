@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pycharm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 PyCharm 2026.3.2 is the Windows build of JetBrains' unified Python IDE. The old Community Edition is folded in: the open-source core stays free, Jupyter now ships inside that core, and every fresh install opens with a 30-day Pro trial. The 2026.3 update brought the redesigned New UI, faster indexing and better AI assistance.
@@ -27,7 +27,7 @@ This is an independent package assembled by maintainers, not a JetBrains release
 ![PyCharm project window with main.py and Python 3.9 interpreter](screenshots/pycharm-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pycharm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -123,7 +123,7 @@ Use the download button on this page — it opens the JetBrains PyCharm 2026 202
 This repository holds an independent build assembled by maintainers. It does not come from JetBrains and implies no endorsement. Product names and logos belong to their owners. The package is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pycharm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
