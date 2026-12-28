@@ -3,4 +3,3 @@
 - reduced startup time
 - fixed audio sync drift
 - smoothed seeking on network streams
-- 27 Dec 2026: small build and docs fixes
