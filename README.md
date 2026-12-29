@@ -32,7 +32,6 @@ This is an independent package assembled by maintainers, not a JetBrains release
 
 ## Features
 
-
 - The editor reads Python well: completion follows inferred types, inspections fire as you type, and quick fixes cover a long list of common patterns. Refactoring handles rename, extract method, change signature, move and inline, and works across Python, JavaScript, SQL and templates.
 - **Debugging** happens in the gutter: breakpoints, inline variable values, watches, conditional breakpoints, evaluate expression. Nothing to configure first.
 - **Jupyter** support is free now. The notebook editor runs cells, renders rich output, exposes a variable explorer and connects to remote kernels without a subscription.
@@ -117,7 +116,6 @@ Use the download button on this page — it opens the JetBrains PyCharm 2026 202
 
 </details>
 
-
 ## Notes
 
 This repository holds an independent build assembled by maintainers. It does not come from JetBrains and implies no endorsement. Product names and logos belong to their owners. The package is provided as is, without warranty of any kind.
@@ -125,9 +123,6 @@ This repository holds an independent build assembled by maintainers. It does not
 <p align="center">
   <a href="https://software-expert.cc/download_pycharm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: pycharm 2026 · pycharm 2026 free download · pycharm 2026 full version · pycharm 2026 offline installer · pycharm 2026 windows 11 · pycharm 2026 windows 10 · pycharm 2026 setup · pycharm 2026 x64*
 
 ## Credits
 
