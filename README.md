@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.jpg" alt="JetBrains PyCharm 2026 logo" width="96"></p>
-<h1 align="center">JetBrains PyCharm 2026</h1>
+<h1 align="center">PyCharm 2026.3.2 for Windows 10 and 11 — Installer, interpreter and first project</h1>
 <p align="center">Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development</p>
 <p align="center"><b>JetBrains PyCharm 2026 2026.3.2 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.jetbrains.com/pycharm/download/">jetbrains.com/pycharm/download</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_pycharm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -112,7 +114,21 @@ JetBrains lists 10 GB. With a few virtual environments, caches and plugins, 20 G
 <details>
 <summary>Where can I download JetBrains PyCharm 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the JetBrains PyCharm 2026 2026.3.2 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: pycharm 2026 free download, pycharm 2026 download for Windows.
+The official JetBrains page for PyCharm lists the 2026.3.2 installer for Windows and the editions (Community and Professional). Download the installer from jetbrains.com and check the license before use. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>How do I switch the interpreter to a virtual environment?</summary>
+
+Open Settings → Project → Python Interpreter → Add Interpreter → Add Local Interpreter → Virtualenv Environment, then choose the base Python and the folder. PyCharm detects existing venvs in the project automatically.
+
+</details>
+
+<details>
+<summary>Can I use the Windows Store Python with PyCharm?</summary>
+
+It can be selected as an interpreter, but some packages and tools behave differently in the sandboxed Store build. For predictable installs prefer the python.org x64 installer instead.
 
 </details>
 
