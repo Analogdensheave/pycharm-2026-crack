@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.jpg" alt="JetBrains PyCharm 2026 logo" width="96"></p>
 <h1 align="center">JetBrains PyCharm 2026</h1>
 <p align="center">Python IDE for Windows with smart completion, debugger, Jupyter, Django and remote development</p>
-<p align="center"><b>JetBrains PyCharm 2026 2026.3.2 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><b>JetBrains PyCharm 2026 2026.3.2 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
