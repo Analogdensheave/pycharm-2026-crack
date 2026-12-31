@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JetBrains PyCharm 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for JetBrains PyCharm 2026.">
+<title>PyCharm slow indexing or interpreter not found</title>
+<meta name="description" content="Check interpreter paths, cache invalidation and memory settings before reinstalling PyCharm.">
 <link rel="canonical" href="https://analogdensheave.github.io/pycharm-2026-crack/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>JetBrains Guide</strong></a><a href="https://github.com/Analogdensheave/pycharm-2026-crack">View on GitHub</a></nav>
 <main>
-<h1>JetBrains PyCharm 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>PyCharm slow indexing or interpreter not found</h1>
+<p class="lead">Common checks for JetBrains PyCharm 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. PyCharm says Python interpreter is invalid</h2>
+<p>Point the interpreter to the actual python.exe (virtualenv folder\Scripts\python.exe or python.org install folder). If you use the Microsoft Store Python, pick it from the list of detected interpreters or install the python.org build and re-select it.</p>
+<h2>2. Indexing never finishes on a large project</h2>
+<p>Exclude heavy folders (node_modules, venv, data, build output) via right-click → Mark Directory as → Excluded. Increase the IDE heap in Help → Change Memory Settings, then restart PyCharm.</p>
+<h2>3. Run configuration fails with No module named</h2>
+<p>Check that the run configuration uses the project interpreter and the right working directory. Install packages into that interpreter (Settings → Python Interpreter → +), not into a different system Python.</p>
+<h2>4. The debugger stops on the wrong line or is very slow</h2>
+<p>Turn off the option to collect data for breakpoints (Settings → Build, Execution, Deployment → Debugger → Data Views), which slows large objects. Ensure source paths match the project root and the interpreter&#x27;s site-packages.</p>
+<h2>5. WSL 2 interpreter does not connect</h2>
+<p>Update Windows to a recent build with WSL 2, install a Python inside the distro, then add it via Add Interpreter → On WSL. Check that the distro is running (wsl -l -v) and that the project is opened from the WSL path.</p>
+<h2>6. How to reset PyCharm settings or caches</h2>
+<p>Use File → Invalidate Caches to rebuild indexes. Settings live in %APPDATA%\JetBrains\PyCharm2026.3; renaming that folder resets the UI, while .idea folders in projects can be recreated.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/Analogdensheave/pycharm-2026-crack">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
